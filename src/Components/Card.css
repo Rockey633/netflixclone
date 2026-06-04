@@ -1,0 +1,46 @@
+.card {
+    width: 250px;
+    height: 200px;
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0 !important;
+
+    background: linear-gradient(180deg, #141414, #0b0b0b);
+    overflow: hidden;
+
+    box-shadow:
+        0 8px 16px rgba(0, 0, 0, 0.35),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+
+    transition:
+        transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+
+    will-change: transform;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(600px circle at var(--x, 50%) var(--y, 50%),
+            rgba(255, 255, 255, 0.08),
+            transparent 40%);
+    opacity: 0;
+    transition: opacity 0.45s ease;
+    pointer-events: none;
+}
+
+.card:hover {
+    transform: translateY(-14px) scale(1.04);
+    box-shadow:
+        0 30px 60px rgba(0, 0, 0, 0.55),
+        0 12px 24px rgba(0, 0, 0, 0.35);
+}
+
+.card:hover::before {
+    opacity: 1;
+}

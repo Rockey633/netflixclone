@@ -1,0 +1,160 @@
+.netflix-navbar {
+    background-color: #141414;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    z-index: 1000;
+}
+
+.search-box {
+    position: relative;
+}
+
+.search-results {
+    position: absolute;
+    top: 40px;
+    width: 250px;
+    background: #141414;
+    border: 1px solid #333;
+    padding: 10px;
+    z-index: 100;
+}
+
+.search-results p {
+    color: white;
+    padding: 6px;
+    cursor: pointer;
+}
+
+.search-results p:hover {
+    background: #333;
+}
+
+/* Logo */
+.navbar__logo h1 {
+    color: #e50914;
+    font-size: 32px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    cursor: pointer;
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+.navbar__logo h1:hover {
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
+
+/* Links */
+.navbar__links {
+    display: flex;
+    gap: 15px;
+}
+
+.navbar__links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.navbar__links a:hover {
+    text-decoration: underline;
+}
+
+/* Right Section */
+.navbar__right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+}
+
+.search-box {
+    position: relative;
+}
+
+.search-results {
+    position: absolute;
+    top: 45px;
+    width: 250px;
+    background: #141414;
+    border: 1px solid #333;
+    z-index: 999;
+}
+
+.search-results p {
+    padding: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+.search-results p:hover {
+    background: #333;
+}
+
+.navbar__right img {
+    width: 35px;
+    height: 35px;
+}
+
+.navbar__right i {
+    font-size: 25px;
+}
+
+.logout-btn {
+    margin-left: 15px;
+    padding: 6px 14px;
+    background: #e50914;
+    border: none;
+    color: white;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    background: #f6121d;
+}
+
+
+@media (max-width: 1024px) {
+    .navbar__links a {
+        font-size: 14px;
+    }
+
+    .navbar__logo h1 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar__links {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        background-color: #141414;
+        width: 100%;
+        flex-direction: column;
+        padding: 20px;
+        display: none;
+    }
+
+    .navbar__links.active {
+        display: flex;
+    }
+
+    .navbar__links a {
+        font-size: 18px;
+        padding: 10px 0;
+    }
+
+    .hamburger {
+        display: block;
+    }
+}

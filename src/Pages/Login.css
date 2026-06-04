@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.netflix-bg {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)),
+        url("https://assets.nflxext.com/ffe/siteui/vlv3/7b3fbbef-8d56-4d3b-bdb5-8fd9c64c5f91/IN-en-20240101-popsignuptwoweeks-perspective_alpha_website_large.jpg");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    background: rgba(0, 0, 0, 0.75);
+    padding: 60px 50px;
+    width: 400px;
+    border-radius: 6px;
+    color: white;
+}
+
+.login-box h1 {
+    margin-bottom: 25px;
+    font-size: 32px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    background: #333;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    font-size: 16px;
+}
+
+.login-box input::placeholder {
+    color: #b3b3b3;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 15px;
+    background: #e50914;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.login-box button:hover {
+    background: #f6121d;
+}
+
+.error {
+    color: #e87c03;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.extra {
+    margin-top: 30px;
+    font-size: 14px;
+    color: #737373;
+}
+
+.extra span {
+    color: white;
+    cursor: pointer;
+}
+
+.extra span:hover {
+    text-decoration: underline;
+}
